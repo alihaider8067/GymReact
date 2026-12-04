@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "..\\..\\GymPro\\GymPro\\GymPro.API\\GymPro.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "GymPro.React\\gympro.React.esproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

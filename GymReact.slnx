@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/Api/">
+    <Project Path="../../GymPro/GymPro/GymPro.API/GymPro.API.csproj" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="../../GymPro/GymPro/Gympro.Application/Gympro.Application.csproj" />
+    <Project Path="../../GymPro/GymPro/GymPro.Domain/GymPro.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="../../GymPro/GymPro/GymPro.Identity/GymPro.Identity.csproj" />
+    <Project Path="../../GymPro/GymPro/Gympro.Infrastructure/Gympro.Infrastructure.csproj" />
+    <Project Path="../../GymPro/GymPro/Gympro.Persistence/Gympro.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/UI/">
+    <Project Path="GymPro.React/gympro.React.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+</Solution>
