@@ -15,22 +15,22 @@ export default function Navbar() {
         <header className="bg-white border-b border-gray-200 sticky top-0 z-10">
             <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
 
-                <Link to="/" className="text-xl font-bold tracking-tight">
+                <a to="/" className="text-xl font-bold tracking-tight">
                     GymPro
-                </Link>
+                </a>
 
                 <nav className="flex items-center gap-6 text-sm font-medium">
-                    <Link to="/plans" className="hover:text-blue-600">
+                    <a href="/" className="hover:text-blue-600">
+                        Home
+                    </a>
+
+                    <a href="#plans" className="hover:text-blue-600">
                         Plans
-                    </Link>
+                    </a>
 
-                    <Link to="/memberships" className="hover:text-blue-600">
-                        Memberships
-                    </Link>
-
-                    <Link to="/payments" className="hover:text-blue-600">
-                        Payments
-                    </Link>
+                    <a href="#about" className="hover:text-blue-600">
+                        About
+                    </a>
 
                     {isLoggedIn ? (
                         <button

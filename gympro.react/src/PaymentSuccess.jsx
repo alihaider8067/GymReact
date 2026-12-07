@@ -21,7 +21,7 @@ function PaymentSuccess() {
                 </p>
 
                 <Link
-                    to="/memberships"
+                    to="/"
                     className="mt-8 inline-block rounded-lg bg-teal-800 px-6 py-3 font-semibold text-white transition hover:bg-teal-700"
                 >
                     View My Membership
